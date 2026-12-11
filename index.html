@@ -1,3 +1,10 @@
+<!-- BURSBUILD-S33. Home restructured to direction 1b "The Record": cobalt hero with the newest piece,
+     a six-card Record grid, three numbered offering panels, the seal + human-led statement, the
+     structure diagram (kept as drawn, Hugh's ruling), saffron contact band. New rules live in
+     site.css (site pages only); styles.css is untouched. ON EVERY NEW PIECE: move the hero piece
+     into the first Record card, drop the oldest card, renumber, and update the hero.
+     Headline "Research you can audit." is a CANDIDATE - Hugh approves before ship.
+     Earlier history follows. -->
 <!-- BURSBUILD-S16. Nav rewired to the 6-item offer-led IA (RES-504 Option A): Home · Research ·
      Training · Advisory · About · News. Method/Platform leave nav (reachable via pillar cards here
      and the Research page's "How the work is done" row). Offering cards now LINK to their pages.
@@ -11,9 +18,9 @@
 <title>Bursera Consulting &mdash; Human-Led &middot; AI-Enabled</title>
 <meta name="description" content="Bursera is a human-led LLM research, training and advisory firm. We do serious, highly evidenced work in a new way — and show how we do it.">
 <link rel="canonical" href="https://burseraconsulting.com/">
-<link rel="icon" href="https://burseraconsulting.com/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="https://burseraconsulting.com/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="https://burseraconsulting.com/apple-touch-icon.png">
+<link rel="icon" href="https://burseraconsulting.com/favicon.svg?v=s33" type="image/svg+xml">
+<link rel="icon" href="https://burseraconsulting.com/favicon.ico?v=s33" sizes="any">
+<link rel="apple-touch-icon" href="https://burseraconsulting.com/apple-touch-icon.png?v=s33">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Bursera Consulting — Human-Led · AI-Enabled">
 <meta property="og:description" content="Bursera is a human-led LLM research, training and advisory firm. We do serious, highly evidenced work in a new way — and show how we do it.">
@@ -21,11 +28,12 @@
 <meta property="og:image" content="https://burseraconsulting.com/images/bursera-southmtn-home.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=s19a">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&family=Literata:opsz,wght@7..72,400;7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=s33a">
+<link rel="stylesheet" href="site.css?v=s33a">
 <script src="news-flag.js" defer></script>
 </head>
-<body class="site-page">
+<body class="site-page is-home">
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="page">
 
@@ -39,75 +47,118 @@
       <a href="/about.html">About</a>
       <a href="/news.html" class="nav-news" data-news-flag>Updates</a>
     </nav>
+    <script>/* phone: bring the current page into view in the one-line nav */
+    (function(){var n=document.querySelector(".site-nav"),c=n&&n.querySelector("[aria-current]");if(c&&n.scrollWidth>n.clientWidth)n.scrollLeft=c.offsetLeft-(n.clientWidth-c.offsetWidth)/2;})();</script>
   </header>
-
-  <header class="masthead">
-    <div class="hero-inner">
-      <div class="hero-text">
-        <p class="tagline">Human-Led<br>AI-Enabled</p>
-        <h1>Credible Research with LLM</h1>
-        <p class="lede">Bursera is a human-led LLM research, training and advisory firm. We clearly show how we maximize the analyst or researcher&rsquo;s role in each piece of work.</p>
-      </div>
-      <figure class="hero-photo">
-        <img src="images/bursera-southmtn-home.jpg" alt="A bursera — the elephant tree — growing out of the rock on South Mountain, Phoenix. Photograph by Hugh McCutchen.">
-      </figure>
-    </div>
-  </header>
-
-  <a class="home-news" href="/model-is-one-part/">
-    <span class="hn-label">How AI systems work &middot; November 29, 2026</span>
-    <span class="hn-headline">The model is just one part of a much more complex system. Paper 1 of the series Learning From Hugging Face.</span>
-    <span class="hn-more">Read the paper &#8594;</span>
-  </a>
-  <a class="hn-update-line" href="/what-we-valued-before/">Also new, November 20: Should universities ban AI or endorse it? &#8594;</a>
 
   <main id="main">
 
-    <section class="group">
-      <div class="group-label">What we do</div>
-      <div class="offerings">
-        <div class="offering">
-          <p class="role">Research &middot; primary</p>
+    <section class="r-hero">
+      <div class="r-wrap r-hero-grid">
+        <div class="r-hero-copy">
+          <p class="r-eyebrow">Human-Led &middot; AI-Enabled</p>
+          <h1>Research you can audit.</h1>
+          <p class="r-lede">Bursera is a human-led LLM research, training and advisory firm. We clearly show how we maximize the analyst or researcher&rsquo;s role in each piece of work.</p>
+        </div>
+        <article class="r-feature" data-topic="llm">
+          <span class="r-frame r-frame--diagram"><img src="model-is-one-part/images/model-is-one-part-og.png" width="1200" height="630" alt="Figure 1 of the paper: the parts of a running AI system. The model, with its training and safeguards, sits above the interface, the harness, the execution environment and the monitors, with governance around all of it."></span>
+          <p class="r-feature-meta">New &middot; No. 07 &middot; How AI systems work &middot; <time datetime="2026-11-29">29 Nov 2026</time></p>
+          <h2 class="r-feature-title"><a href="/model-is-one-part/">The model is just one part of a much more complex system <span aria-hidden="true">&#8594;</span></a></h2>
+        </article>
+      </div>
+    </section>
+
+    <section class="r-section r-wrap" aria-labelledby="record-h">
+      <div class="r-sechead">
+        <h2 id="record-h">The Record</h2>
+        <a class="r-more" href="/news.html">All work <span aria-hidden="true">&#8594;</span></a>
+      </div>
+      <ol class="r-grid" reversed>
+        <li class="r-card" data-topic="learning">
+          <span class="r-frame"><img src="what-we-valued-before/images/what-we-valued-before-og.jpg" width="1200" height="630" loading="lazy" alt="Cartoon of a campus wall with three gates marked Endorse AI, Ban AI and a small open door marked Learn to Lead AI, with students queuing at the gates."></span>
+          <p class="r-card-meta"><b>06 &middot; AI and learning</b> &middot; <time datetime="2026-11-20">20 Nov 2026</time></p>
+          <h3><a href="/what-we-valued-before/">What We Valued Before</a></h3>
+          <p class="r-card-desc">A friend in higher education asked a question many university leaders are asking after the Chronicle&rsquo;s interview with Gregory Conti: should we ban AI or endorse it?</p>
+        </li>
+        <li class="r-card" data-topic="llm">
+          <span class="r-frame r-frame--diagram"><img src="graepel-response/images/graepel-response-og.jpg" width="1200" height="630" loading="lazy" alt="Diagram of three stacked loops: a turn loop in minutes, a session loop in hours and a rules loop in days, with the language model working only in the turn loop."></span>
+          <p class="r-card-meta"><b>05 &middot; How LLMs work</b> &middot; <time datetime="2026-10-07">7 Oct 2026</time></p>
+          <h3><a href="/graepel-response/">Graepel is right: serious knowledge work needs more than a chat window</a></h3>
+          <p class="r-card-desc">Thore Graepel argues in MIT Technology Review that LLMs predict the next word and do not reason.</p>
+        </li>
+        <li class="r-card" data-topic="industry">
+          <span class="r-frame"><img src="how-bloomberg-used-ai/og-bloomberg-ai.jpg" width="1200" height="630" loading="lazy" alt="The words Predictive, Generative and Agentic repeated over a blue and violet particle field."></span>
+          <p class="r-card-meta"><b>04 &middot; AI in industry</b> &middot; <time datetime="2026-09-14">14 Sep 2026</time></p>
+          <h3><a href="/how-bloomberg-used-ai/part-1.html">How Bloomberg Used AI</a></h3>
+          <p class="r-card-desc">Eleven of Bloomberg's publicly documented AI systems from the past ten years, traced case by case from the published record &mdash; predictive, generative, and agentic, in four parts, closing with a full bibliography and provenance record.</p>
+        </li>
+        <li class="r-card" data-topic="team">
+          <span class="r-frame"><img src="news/images/og-knots.jpg" width="1200" height="630" loading="lazy" alt="The Interns: five young colleagues in an office, waving and giving a thumbs up, beside a wall sign reading The Interns."></span>
+          <p class="r-card-meta"><b>03 &middot; The AI writing team</b> &middot; <time datetime="2026-09-09">9 Sep 2026</time></p>
+          <h3><a href="/news/the-interns-on-hedging.html">What managing a team of Interns is actually like</a></h3>
+          <p class="r-card-desc">A 20+ page paper on ten years of AI, a team of Interns powered by Claude, and one habit that nearly made the whole thing impossible to take seriously &mdash; hedging every absence in the record until the paper read like an accusation.</p>
+        </li>
+        <li class="r-card" data-topic="medicine">
+          <span class="r-frame"><img src="nature-medicine-openevidence-uptodate/images/clinical-llm-battle-og.jpg" width="1200" height="630" loading="lazy" alt="Cartoon of an arena under a banner reading Clinical LLM Battle 2026: three figures labelled Team general LLMs face two labelled Team clinical tools, with two clinicians on a podium between them."></span>
+          <p class="r-card-meta"><b>02 &middot; AI in medicine</b> &middot; <time datetime="2026-07-29">29 Jul 2026</time></p>
+          <h3><a href="/nature-medicine-openevidence-uptodate/"><em>Nature Medicine</em> compared the big chat models to OpenEvidence and UpToDate</a></h3>
+          <p class="r-card-desc">A June 2026 <em>Nature Medicine</em> study reported that three general-purpose frontier models outscored OpenEvidence and UpToDate Expert AI on every benchmark it ran.</p>
+        </li>
+        <li class="r-card" data-topic="industry">
+          <span class="r-frame r-frame--diagram"><img src="reaching-the-physician/images/rtp-og.png" width="1200" height="630" loading="lazy" alt="Part of a table of education sub-mechanisms from the brief: speaker bureaus, peer-to-peer and accredited education, each rated for accessible and no-see physicians."></span>
+          <p class="r-card-meta"><b>01 &middot; Industry analysis</b> &middot; <time datetime="2026-06">Jun 2026</time></p>
+          <h3><a href="/reaching-the-physician/">Reaching the Physician</a></h3>
+          <p class="r-card-desc">How pharmaceutical manufacturers reach the physicians who prescribe their products.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="r-section r-wrap" aria-labelledby="offer-h">
+      <div class="r-sechead">
+        <h2 id="offer-h">What we do</h2>
+      </div>
+      <div class="r-offers">
+        <div class="r-offer r-offer--1">
+          <p class="r-num" aria-hidden="true">1</p>
           <h3>Research</h3>
-          <p>You bring a question your organization needs answered well &mdash; a market to understand, a claim to pressure-test, a decision that needs an evidence base under it. We build that base and return work you can act on, with the sources attached and the thin spots marked.</p>
-          <p><a href="/research_examples.html">The work, and how it is done &#8594;</a></p>
+          <p class="r-role">Research &middot; primary</p>
+          <p class="r-body">You bring a question your organization needs answered well &mdash; a market to understand, a claim to pressure-test, a decision that needs an evidence base under it. We build that base and return work you can act on, with the sources attached and the thin spots marked.</p>
+          <p class="r-go"><a href="/research_examples.html">The work, and how it is done <span aria-hidden="true">&#8594;</span></a></p>
         </div>
-        <div class="offering">
-          <p class="role">Capability transfer</p>
+        <div class="r-offer r-offer--2">
+          <p class="r-num" aria-hidden="true">2</p>
           <h3>Training</h3>
-          <p>For the researchers, analysts, reporters and reviewers who want the capability in-house, we teach the practice behind the work: how to direct an LLM the way you would direct a team &mdash; setting direction, reviewing critically, deciding when it is ready.</p>
-          <p><a href="/llm-leadership.html">The practice, taught &#8594;</a></p>
+          <p class="r-role">Capability transfer</p>
+          <p class="r-body">For the researchers, analysts, reporters and reviewers who want the capability in-house, we teach the practice behind the work: how to direct an LLM the way you would direct a team &mdash; setting direction, reviewing critically, deciding when it is ready.</p>
+          <p class="r-go"><a href="/llm-leadership.html">The practice, taught <span aria-hidden="true">&#8594;</span></a></p>
         </div>
-        <div class="offering">
-          <p class="role">Leadership Consulting</p>
+        <div class="r-offer r-offer--3">
+          <p class="r-num" aria-hidden="true">3</p>
           <h3>Advisory</h3>
-          <p>Helping leaders see what these tools are for &mdash; their own thinking, research and analysis &mdash; and bring that way of working into their organization.</p>
-          <p><a href="/advisory.html">The shift, one leader at a time &#8594;</a></p>
+          <p class="r-role">Leadership Consulting</p>
+          <p class="r-body">Helping leaders see what these tools are for &mdash; their own thinking, research and analysis &mdash; and bring that way of working into their organization.</p>
+          <p class="r-go"><a href="/advisory.html">The shift, one leader at a time <span aria-hidden="true">&#8594;</span></a></p>
         </div>
       </div>
     </section>
 
-    <section class="group">
-      <div class="group-label">Why it is different</div>
-      <div class="entry">
-        <p class="summary">Our methodology and platform make the researcher the leader of a capable team &mdash; analysts, writers, fact-checkers. The process is open, the platform and tools are open, and the results make clear how the work was done. The proof is in the work itself.</p>
+    <section class="r-section r-wrap" aria-labelledby="led-h">
+      <div class="r-sechead">
+        <h2 id="led-h">Human-led, disclosed</h2>
       </div>
-      <div class="seal-block">
-        <img src="favicon.svg" alt="The Bursera mark">
-        <p>Every published piece carries the Bursera mark and a provenance record you can inspect &mdash; how the work was done, what it rests on, and who is accountable for it.</p>
-      </div>
-    </section>
-
-    <section class="group">
-      <div class="group-label">Human-led, disclosed</div>
-      <div class="entry">
-        <p class="summary">Every engagement is led by a named analyst &mdash; one accountable person directing the work, reviewing it critically, and deciding when it is ready. We tell you where the AI did the lifting and where human judgment made the call. The judgment is the point, and it is never anonymous.</p>
+      <div class="r-led">
+        <p>Every engagement is led by a named analyst &mdash; one accountable person directing the work, reviewing it critically, and deciding when it is ready. We tell you where the AI did the lifting and where human judgment made the call. The judgment is the point, and it is never anonymous.</p>
+        <div class="r-seal">
+          <img src="favicon.svg" width="48" height="48" alt="The Bursera mark">
+          <p>Every published piece carries the Bursera mark and a provenance record you can inspect &mdash; how the work was done, what it rests on, and who is accountable for it.</p>
+        </div>
       </div>
     </section>
 
-    <section class="group">
-      <div class="group-label">How the offerings fit</div>
-      <div class="entry">
+    <section class="r-section r-wrap" aria-labelledby="fit-h">
+      <div class="r-sechead">
+        <h2 id="fit-h">How the offerings fit</h2>
+      </div>
         <div class="structure-diagram" role="img" aria-label="Bursera structure: the customer at the top, three coupled offerings, one human-led trunk, and a visible foundation. Offering and foundation regions link to their pages.">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 650" style="width:100%;height:auto;display:block" font-family="Georgia, 'Times New Roman', serif">
   <!-- Bursera structure v0.1 — literal companion to the tree.
@@ -223,13 +274,15 @@
             <span class="pc-desc">Guides for building the capability in-house &mdash; learn to direct the tool and ship real work.</span>
           </a>
         </div>
-      </div>
     </section>
 
-    <section class="group">
-      <div class="group-label">Start here</div>
-      <div class="entry">
-        <p class="summary">The best first step is a short conversation about the question you are trying to answer. <a href="mailto:contact@burseraconsulting.com">Contact us</a>.</p>
+    <section class="r-contact" aria-labelledby="start-h">
+      <div class="r-wrap r-contact-in">
+        <div class="r-contact-text">
+          <h2 id="start-h">Start here</h2>
+          <p>The best first step is a short conversation about the question you are trying to answer.</p>
+        </div>
+        <a class="r-btn" href="mailto:contact@burseraconsulting.com">Contact us</a>
       </div>
     </section>
 

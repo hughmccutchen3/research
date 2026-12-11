@@ -36,17 +36,18 @@
 <title>Updates — Bursera Consulting</title>
 <meta name="description" content="Our latest analysis of AI industry news, research papers, and other examples of Bursera's work &mdash; each one human-led, and published with the record of how it was made.">
 <link rel="canonical" href="https://burseraconsulting.com/news.html">
-<link rel="icon" href="https://burseraconsulting.com/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="https://burseraconsulting.com/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="https://burseraconsulting.com/apple-touch-icon.png">
+<link rel="icon" href="https://burseraconsulting.com/favicon.svg?v=s33" type="image/svg+xml">
+<link rel="icon" href="https://burseraconsulting.com/favicon.ico?v=s33" sizes="any">
+<link rel="apple-touch-icon" href="https://burseraconsulting.com/apple-touch-icon.png?v=s33">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Updates — Bursera Consulting">
 <meta property="og:description" content="Our latest analysis of AI industry news, research papers, and other examples of Bursera's work &mdash; each one human-led, and published with the record of how it was made.">
 <meta property="og:url" content="https://burseraconsulting.com/news.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=s19a">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&family=Literata:opsz,wght@7..72,400;7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=s33a">
+<link rel="stylesheet" href="site.css?v=s33a">
 <script src="news-flag.js" defer></script>
 <style>
 /* Updates row layout, page-local (BURSBUILD 2026-07-29, option B).
@@ -94,7 +95,7 @@ body.site-page .news-theme{ max-width:none; flex:none; display:block; margin-top
 </style>
 
 </head>
-<body class="site-page">
+<body class="site-page is-hub">
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="page">
 
@@ -108,6 +109,8 @@ body.site-page .news-theme{ max-width:none; flex:none; display:block; margin-top
       <a href="/about.html">About</a>
       <a href="/news.html" class="nav-news" data-news-flag aria-current="page">Updates</a>
     </nav>
+    <script>/* phone: bring the current page into view in the one-line nav */
+    (function(){var n=document.querySelector(".site-nav"),c=n&&n.querySelector("[aria-current]");if(c&&n.scrollWidth>n.clientWidth)n.scrollLeft=c.offsetLeft-(n.clientWidth-c.offsetWidth)/2;})();</script>
   </header>
 
   <header class="masthead">
@@ -121,44 +124,44 @@ body.site-page .news-theme{ max-width:none; flex:none; display:block; margin-top
       <div class="group-label">Most recent</div>
 
       <ol class="news-list">
-        <li class="news-item">
+        <li class="news-item" data-topic="llm">
           <a class="news-thumb" href="/model-is-one-part/" tabindex="-1" aria-hidden="true"><img src="news/images/thumb-model-is-one-part.jpg" width="264" height="138" alt="" loading="lazy"></a>
           <p class="news-meta"><span class="news-date">November 29, 2026</span> <span class="news-cat">How AI systems work</span> <span class="news-badge">New</span> </p>
           <a class="news-headline" href="/model-is-one-part/">The model is just one part of a much more complex system</a>
           <p class="news-theme">Paper 1 of the series Learning From Hugging Face. What people call &ldquo;AI&rdquo; is a system, not a model: the harness, tools, execution environment, controls, and governance around the model decide much of what it does, and who runs each one depends on how you reach it.</p>
         </li>
-        <li class="news-item">
+        <li class="news-item" data-topic="learning">
           <a class="news-thumb" href="/what-we-valued-before/" tabindex="-1" aria-hidden="true"><img src="news/images/thumb-what-we-valued-before.jpg" width="264" height="138" alt="" loading="lazy"></a>
           <p class="news-meta"><span class="news-date">November 20, 2026</span> <span class="news-cat">AI and learning</span> <span class="news-badge">New</span> </p>
           <a class="news-headline" href="/what-we-valued-before/">What We Valued Before</a>
           <p class="news-theme">A friend in higher education asked a question many university leaders are asking after the Chronicle&rsquo;s interview with Gregory Conti: should we ban AI or endorse it? Hugh McCutchen&rsquo;s answer is neither: students need to learn the work and learn to lead the tools, and both take practice.</p>
         </li>
-        <li class="news-item">
+        <li class="news-item" data-topic="llm">
           <a class="news-thumb" href="/graepel-response/" tabindex="-1" aria-hidden="true"><img src="news/images/thumb-graepel-response.jpg" width="264" height="138" alt="" loading="lazy"></a>
           <p class="news-meta"><span class="news-date">October 7, 2026</span> <span class="news-cat">How LLMs work</span> </p>
           <a class="news-headline" href="/graepel-response/">Graepel is right: serious knowledge work needs more than a chat window</a>
           <p class="news-theme">Thore Graepel argues in MIT Technology Review that LLMs predict the next word and do not reason. This piece agrees, then asks what follows for anyone using them on serious work: a record kept outside the chat, checks that do not rely on the model grading its own work, and a person who answers for the result. Hugh McCutchen&rsquo;s own view sits in marked panels, and the model has a closing note of its own.</p>
         </li>
-        <li class="news-item">
+        <li class="news-item" data-topic="industry">
           <a class="news-thumb" href="/how-bloomberg-used-ai/part-1.html" tabindex="-1" aria-hidden="true"><img src="news/images/thumb-bloomberg-ai.jpg" width="264" height="138" alt="" loading="lazy"></a>
           <p class="news-meta"><span class="news-date">September 14, 2026</span> <span class="news-cat">AI in industry</span> </p>
           <a class="news-headline" href="/how-bloomberg-used-ai/part-1.html">How Bloomberg Used AI</a>
           <p class="news-theme">Eleven of Bloomberg's publicly documented AI systems from the past ten years, traced case by case from the published record &mdash; predictive, generative, and agentic, in four parts, closing with a full bibliography and provenance record.</p>
         </li>
-        <li class="news-item">
+        <li class="news-item" data-topic="team">
           <a class="news-thumb" href="/news/the-interns-on-hedging.html" tabindex="-1" aria-hidden="true"><img src="news/images/thumb-knots.jpg" width="264" height="138" alt="" loading="lazy"></a>
           <p class="news-meta"><span class="news-date">September 9, 2026</span> <span class="news-cat">The AI Writing Team</span> </p>
           <a class="news-headline" href="/news/the-interns-on-hedging.html">What managing a team of Interns is actually like</a>
           <p class="news-theme">A 20+ page paper on ten years of AI, a team of Interns powered by Claude, and one habit that nearly made the whole thing impossible to take seriously &mdash; hedging every absence in the record until the paper read like an accusation. Ends with the team&rsquo;s own account of it, <a href="/the-interns/on-hedging/">published as written</a>.</p>
         </li>
 
-        <li class="news-item">
+        <li class="news-item" data-topic="medicine">
           <a class="news-thumb" href="/nature-medicine-openevidence-uptodate/" tabindex="-1" aria-hidden="true"><img src="news/images/thumb-llm4md.jpg" width="264" height="138" alt="" loading="lazy"></a>
           <p class="news-meta"><span class="news-date">July 29, 2026</span> <span class="news-cat">Clinical AI</span> </p>
           <a class="news-headline" href="/nature-medicine-openevidence-uptodate/"><em>Nature Medicine</em> compared the big chat models to OpenEvidence and UpToDate</a>
           <p class="news-theme">A June 2026 <em>Nature Medicine</em> study reported that three general-purpose frontier models outscored OpenEvidence and UpToDate Expert AI on every benchmark it ran. Six weeks later one vendor had demanded a retraction, the other disputed the measurement, and six separate objections were in play &mdash; none of them adjudicated. We read the paper in full and its published evaluation code line by line.</p>
         </li>
-        <li class="news-item">
+        <li class="news-item" data-topic="industry">
           <a class="news-thumb" href="/reaching-the-physician/" tabindex="-1" aria-hidden="true"><img src="news/images/thumb-reaching-the-physician.jpg" width="264" height="138" alt="" loading="lazy"></a>
           <p class="news-meta"><span class="news-date">July 28, 2026</span> <span class="news-cat">Industry analysis</span> </p>
           <a class="news-headline" href="/reaching-the-physician/">Reaching the Physician</a>
@@ -170,7 +173,7 @@ body.site-page .news-theme{ max-width:none; flex:none; display:block; margin-top
           <a class="news-headline" href="/news/the-interns-first-meeting.html">The Interns, Episode 1 &#8212; First Meeting</a>
           <p class="news-theme">Six interns land in a single Teams channel, and their new manager learns the team is brilliant and not remotely psychic. Generic work is the tell; the fix is handing over the one thing only he has.</p>
         </li>
-        <li class="news-item">
+        <li class="news-item" data-topic="llm">
           <a class="news-thumb" href="/news/jspace-directors-chair.html" tabindex="-1" aria-hidden="true"><img src="news/images/thumb-jspace.jpg" width="264" height="138" alt="" loading="lazy"></a>
           <p class="news-meta"><span class="news-date">July 10, 2026</span> <span class="news-cat">Interpretability</span> <a class="news-badge" href="/news/jspace-directors-chair.html#update">Update July 12</a> </p>
           <a class="news-headline" href="/news/jspace-directors-chair.html">J-space &#8212; what a team leader needs to know</a>

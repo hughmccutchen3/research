@@ -297,23 +297,24 @@ body.reading-body{
    ============================================================================= */
 .paper-bar{
   font-family:var(--font-sans);
-  background:var(--white);
-  border-bottom:1px solid var(--slate-200);
+  background:#1D3BCC;               /* cobalt, BURSBUILD-S33: matches the site header */
+  border-bottom:1px solid rgba(255,255,255,.35);
   display:flex; align-items:center; justify-content:space-between; gap:var(--space-4);
   padding:var(--space-3) var(--gutter-mobile);
   /* static, not sticky: several whitepapers carry their own sticky nav — a second
      sticky bar would overlap. This bar sits at the very top and scrolls away. */
 }
 .paper-bar .paper-bar__brand{
-  font-weight:700; font-size:1rem; letter-spacing:-.01em;
-  color:var(--slate-900); text-decoration:none; white-space:nowrap;
+  font-weight:800; font-size:1rem; letter-spacing:.02em; text-transform:uppercase;
+  color:#FFFFFF; text-decoration:none; white-space:nowrap;
 }
-.paper-bar .paper-bar__brand span{ color:var(--brass-700); }
+.paper-bar .paper-bar__brand span{ color:#FFFFFF; font-weight:500; }
 .paper-bar .paper-bar__back{
-  font-size:.875rem; color:var(--slate-600); text-decoration:none;
+  font-size:.875rem; font-weight:500; color:#FFFFFF; text-decoration:none;
   min-height:44px; line-height:44px; white-space:nowrap;
 }
-.paper-bar .paper-bar__back:hover{ color:var(--brass-700); }
+.paper-bar .paper-bar__back:hover{ color:#F2B632; }
+.paper-bar a:focus-visible{ outline:2px solid #F2B632; outline-offset:2px; }
 @media (min-width:720px){
   .paper-bar{ padding:var(--space-3) var(--space-9); }
 }
@@ -605,13 +606,15 @@ body.site-page .pillar-card .pc-desc{
 .bseal{ position:absolute; top:12px; right:14px; display:flex; align-items:stretch; gap:6px; text-decoration:none; z-index:5; }
 .bseal .bmark{ display:block; width:26px; height:26px; border-radius:5px; animation:bglow 3s ease-out 1; }
 .bseal .btext{ display:flex; flex-direction:column; justify-content:space-between; height:26px; }
-.bseal .btext span{ font-family:Georgia,"Times New Roman",serif; font-size:10.5px; line-height:1.15; color:#e8d9ae; text-decoration:underline; text-underline-offset:2px; text-decoration-thickness:1px; text-decoration-color:rgba(201,163,61,.8); }
-.bseal:hover .btext span{ color:#C9A33D; }
-.bseal--light .btext span{ color:#8b6a3b; text-decoration-color:rgba(139,106,59,.8); }
-.bseal--light:hover .btext span{ color:#5a3e00; }
-.bseal .btip{ position:absolute; top:calc(100% + 7px); right:0; white-space:nowrap; background:#0F172A; border:1px solid rgba(201,163,61,.6); color:#e8d9ae; font-size:10px; font-family:Georgia,serif; padding:4px 9px; border-radius:4px; opacity:0; transform:translateY(-3px); pointer-events:none; transition:opacity .18s ease, transform .18s ease; }
+.bseal .btext span{ font-family:'Archivo','Helvetica Neue',Arial,sans-serif; font-weight:700; font-size:10.5px; line-height:1.15; letter-spacing:.06em; text-transform:uppercase; color:#FFFFFF; text-decoration:none; }
+.bseal:hover .btext span{ color:#F2B632; }
+.bseal--light .btext span{ color:#111111; }
+.bseal--light:hover .btext span{ color:#1D3BCC; }
+.bseal:focus-visible{ outline:2px solid #F2B632; outline-offset:3px; }
+.bseal .btip{ position:absolute; top:calc(100% + 7px); right:0; white-space:nowrap; background:#111111; border:1px solid rgba(242,182,50,.7); color:#FFFFFF; font-size:10px; font-family:'Archivo','Helvetica Neue',Arial,sans-serif; padding:4px 9px; border-radius:4px; opacity:0; transform:translateY(-3px); pointer-events:none; transition:opacity .18s ease, transform .18s ease; }
 .bseal:hover .btip, .bseal:focus .btip{ opacity:1; transform:translateY(0); }
-@keyframes bglow{ 0%{box-shadow:0 0 0 0 rgba(201,163,61,0);} 22%{box-shadow:0 0 10px 2px rgba(201,163,61,.75);} 55%{box-shadow:0 0 7px 1px rgba(201,163,61,.35);} 100%{box-shadow:0 0 0 0 rgba(201,163,61,0);} }
+@keyframes bglow{ 0%{box-shadow:0 0 0 0 rgba(242,182,50,0);} 22%{box-shadow:0 0 10px 2px rgba(242,182,50,.8);} 55%{box-shadow:0 0 7px 1px rgba(242,182,50,.4);} 100%{box-shadow:0 0 0 0 rgba(242,182,50,0);} }
 @media (prefers-reduced-motion:reduce){ .bseal .bmark{ animation:none; } }
 /* static (non-link) pillar card — Research page provenance explainer */
 body.site-page div.pillar-card{ cursor:default; }
+

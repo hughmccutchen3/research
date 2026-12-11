@@ -16,9 +16,9 @@
 <title>Research — Bursera Consulting</title>
 <meta name="description" content="Research from Bursera Consulting: you bring a question your organization needs answered well; we build the evidence base under it, with sources attached and thin spots marked.">
 <link rel="canonical" href="https://burseraconsulting.com/research_examples.html">
-<link rel="icon" href="https://burseraconsulting.com/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="https://burseraconsulting.com/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="https://burseraconsulting.com/apple-touch-icon.png">
+<link rel="icon" href="https://burseraconsulting.com/favicon.svg?v=s33" type="image/svg+xml">
+<link rel="icon" href="https://burseraconsulting.com/favicon.ico?v=s33" sizes="any">
+<link rel="apple-touch-icon" href="https://burseraconsulting.com/apple-touch-icon.png?v=s33">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Research — Bursera Consulting">
 <meta property="og:description" content="You bring a question your organization needs answered well; we build the evidence base under it, with sources attached and thin spots marked.">
@@ -26,8 +26,9 @@
 <meta property="og:url" content="https://burseraconsulting.com/research_examples.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=s19a">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&family=Literata:opsz,wght@7..72,400;7..72,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=s33a">
+<link rel="stylesheet" href="site.css?v=s33a">
 <script src="news-flag.js" defer></script>
 <style>
 /* page-local cluster layout (same pattern as the Training page); shared chrome + tokens from /styles.css */
@@ -60,7 +61,7 @@
 .feature .feat-media{order:2}.feature .feat-body{order:1}}
 </style>
 </head>
-<body class="site-page">
+<body class="site-page is-hub">
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="page">
 
@@ -74,6 +75,8 @@
       <a href="/about.html">About</a>
       <a href="/news.html" class="nav-news" data-news-flag>Updates</a>
     </nav>
+    <script>/* phone: bring the current page into view in the one-line nav */
+    (function(){var n=document.querySelector(".site-nav"),c=n&&n.querySelector("[aria-current]");if(c&&n.scrollWidth>n.clientWidth)n.scrollLeft=c.offsetLeft-(n.clientWidth-c.offsetWidth)/2;})();</script>
   </header>
 
   <header class="masthead">
@@ -83,7 +86,7 @@
 
   <main id="main">
 
-    <section class="group feature">
+    <section class="group feature" data-topic="industry">
       <p class="feat-label">Featured research</p>
       <div class="feat-grid">
         <div class="feat-body">
@@ -116,7 +119,7 @@
             <span class="pc-desc">What holds the analysis together across days of work and hundreds of sources. Built for research with LLMs; its first test is the work on this site.</span>
           </a>
           <div class="pillar-card">
-            <span class="pc-title"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="width:14px;height:14px;vertical-align:-2px;margin-right:6px"><rect width="100" height="100" rx="18" fill="#0F172A" stroke="#C9A33D" stroke-width="4"/><text x="50" y="72" text-anchor="middle" font-family="Georgia,serif" font-weight="600" font-size="66" fill="#C9A33D">B</text></svg>Provenance</span>
+            <span class="pc-title"><svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="width:14px;height:14px;vertical-align:-2px;margin-right:6px"><rect width="100" height="100" rx="10" fill="#F2B632"/><path fill="#111111" d="M23.5 79V21H58.9Q63.4 21 67.1 22.8Q70.7 24.5 72.8 27.8Q75 31 75 35.3Q75 39.1 73.7 41.8Q72.4 44.5 70.2 46.2Q68.1 47.8 65.4 48.7V49Q68.5 49.7 71 51.4Q73.6 53.2 75 56.1Q76.5 59.1 76.5 63.3Q76.5 68.3 74.1 71.8Q71.8 75.3 67.9 77.1Q64 79 59.2 79ZM38.6 67.3H55.1Q57.8 67.3 59.4 65.7Q61.1 64.1 61.1 60.8Q61.1 59.1 60.3 57.7Q59.6 56.3 58.2 55.5Q56.8 54.8 54.8 54.8H38.6ZM38.6 44H53.7Q55.6 44 56.9 43.3Q58.2 42.5 58.9 41.2Q59.6 39.8 59.6 38Q59.6 35.3 58 33.7Q56.4 32.2 54 32.2H38.6Z"/></svg>Provenance</span>
             <span class="pc-desc">Provenance is the inspectable record of how a research artifact was developed: its evidence, inputs, methods, human judgment, AI/tool participation, material decisions, revisions, assumptions, and scope boundaries. Every published piece carries this seal &mdash; Human&nbsp;Led &mdash; linking to that record.</span>
           </div>
         </div>
@@ -154,12 +157,12 @@
     <section class="group">
       <div class="group-label">The work &mdash; complete papers</div>
 
-      <div class="entry">
+      <div class="entry" data-topic="medicine">
         <a class="entry-title" href="nature-medicine-openevidence-uptodate/"><em>Nature Medicine</em> Compared the Big Chat Models to OpenEvidence and UpToDate</a>
         <p class="summary">A June 2026 <em>Nature Medicine</em> study reported that three general-purpose frontier models outscored OpenEvidence and UpToDate Expert AI on every benchmark it ran. Six weeks later one vendor had demanded a retraction, the other disputed the measurement, and six separate objections were in play. This reads the paper in full and its published evaluation code line by line, then sets out the argument &mdash; twenty-one sources, each labelled with whether it was read at source, retrieved by an automated pass, or supplied by a vendor. Where Bursera gives its own view rather than the record, it is marked on the page. <a href="nature-medicine-openevidence-uptodate/provenance.html">See how it was made</a>.</p>
       </div>
 
-      <div class="entry media-entry media-left">
+      <div class="entry media-entry media-left" data-topic="industry">
         <figure class="card-media"><img src="how-bloomberg-used-ai/ai-history-bloomberg-header.jpg" alt=""></figure>
         <div class="card-body">
         <a class="entry-title" href="how-bloomberg-used-ai/part-1.html">How Bloomberg Used AI</a>

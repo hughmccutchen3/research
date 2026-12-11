@@ -14,16 +14,17 @@
      BURSBUILD-S09: clusters + card images added per RES-347/RES-353. -->
 <!DOCTYPE html>
 <html lang="en"><head>
-<link rel="stylesheet" href="styles.css?v=s19a">
+<link rel="stylesheet" href="styles.css?v=s33a">
+<link rel="stylesheet" href="site.css?v=s33a">
 <script src="news-flag.js" defer></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Training — Bursera Consulting</title>
 <meta name="description" content="Training from Bursera Consulting: teaching researchers, analysts and leaders to direct large language models the way you would direct a team — and get work that holds up.">
 <link rel="canonical" href="https://burseraconsulting.com/llm-leadership.html">
-<link rel="icon" href="https://burseraconsulting.com/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="https://burseraconsulting.com/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="https://burseraconsulting.com/apple-touch-icon.png">
+<link rel="icon" href="https://burseraconsulting.com/favicon.svg?v=s33" type="image/svg+xml">
+<link rel="icon" href="https://burseraconsulting.com/favicon.ico?v=s33" sizes="any">
+<link rel="apple-touch-icon" href="https://burseraconsulting.com/apple-touch-icon.png?v=s33">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Training — Bursera Consulting">
 <meta property="og:description" content="Teaching researchers, analysts and leaders to direct large language models the way you would direct a team — and get work that holds up.">
@@ -31,7 +32,7 @@
 <meta property="og:url" content="https://burseraconsulting.com/llm-leadership.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,400..800&family=Literata:opsz,wght@7..72,400;7..72,500&display=swap" rel="stylesheet">
 <style>
 /* page-local prose layout; shared chrome + tokens come from /styles.css */
 .pillar-intro{max-width:44rem;margin:0 0 2.4rem}
@@ -61,7 +62,7 @@
 .callout-band a:hover{color:var(--brass-100);border-bottom-color:var(--brass-100)}
 </style>
 </head>
-<body class="site-page">
+<body class="site-page is-hub">
 <a class="skip-link" href="#main">Skip to content</a>
 <div class="page">
 
@@ -75,6 +76,8 @@
     <a href="/about.html">About</a>
     <a href="/news.html" class="nav-news" data-news-flag>Updates</a>
   </nav>
+  <script>/* phone: bring the current page into view in the one-line nav */
+  (function(){var n=document.querySelector(".site-nav"),c=n&&n.querySelector("[aria-current]");if(c&&n.scrollWidth>n.clientWidth)n.scrollLeft=c.offsetLeft-(n.clientWidth-c.offsetWidth)/2;})();</script>
 </header>
 
 <header class="masthead">
@@ -120,8 +123,8 @@
   </div>
 </section>
 
-<section class="cluster media-entry media-left">
-  <figure class="card-media"><img src="model-is-one-part/images/model-is-one-part-og.png" alt="Figure 1 of the paper: the parts of a running AI system, from the interface you use to the governance over every layer."></figure>
+<section class="cluster media-entry media-left" data-topic="llm">
+  <figure class="card-media"><img class="is-diagram" src="model-is-one-part/images/model-is-one-part-og.png" alt="Figure 1 of the paper: the parts of a running AI system, from the interface you use to the governance over every layer."></figure>
   <div class="card-body">
   <p class="role">Understanding the system</p>
   <h2><a href="/model-is-one-part/">The model is just one part of a much more complex system</a></h2>

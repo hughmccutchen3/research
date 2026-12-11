@@ -7,9 +7,9 @@
 <meta name="description" content="Part 1 of 4: Foundations. A decade of Bloomberg's predictive, generative and agentic AI systems, traced case by case from the published record.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://burseraconsulting.com/how-bloomberg-used-ai/part-1.html">
-<link rel="icon" href="https://burseraconsulting.com/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="https://burseraconsulting.com/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="https://burseraconsulting.com/apple-touch-icon.png">
+<link rel="icon" href="https://burseraconsulting.com/favicon.svg?v=s33" type="image/svg+xml">
+<link rel="icon" href="https://burseraconsulting.com/favicon.ico?v=s33" sizes="any">
+<link rel="apple-touch-icon" href="https://burseraconsulting.com/apple-touch-icon.png?v=s33">
 <meta property="og:type" content="article">
 <meta property="og:title" content="Foundations &mdash; How Bloomberg Used AI, Part 1 of 4">
 <meta property="og:description" content="Part 1 of 4: Foundations. A decade of Bloomberg's predictive, generative and agentic AI systems, traced from the published record.">
@@ -184,15 +184,16 @@ html{scroll-padding-top:96px}
 /* --- BURSBUILD-S25 v3.0: site-adaptation chrome over the AIJM multi-page build --- */
 .site-header{
   font-family:'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
-  background:#FFFFFF; border-bottom:1px solid #E2E8F0;
+  background:#1D3BCC; border-bottom:1px solid rgba(255,255,255,.35);
   display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between;
   gap:12px 20px; padding:12px 24px;
 }
-.site-header .wordmark{ font-weight:700; font-size:1.125rem; letter-spacing:-.01em; color:#0F172A; text-decoration:none; white-space:nowrap; }
-.site-header .wordmark span{ color:#8B6914; }
+.site-header .wordmark{ font-weight:800; font-size:1.125rem; letter-spacing:.02em; text-transform:uppercase; color:#FFFFFF; text-decoration:none; white-space:nowrap; }
+.site-header .wordmark span{ color:#FFFFFF; font-weight:500; }
 .site-header .site-nav{ display:flex; flex-wrap:wrap; gap:16px; font-size:14px; list-style:none; margin:0; padding:0; }
-.site-header .site-nav a{ display:inline-block; min-height:44px; line-height:44px; color:#475569; text-decoration:none; border-bottom:2px solid transparent; transition:color .15s,border-color .15s; }
-.site-header .site-nav a:hover{ color:#8B6914; border-bottom-color:#C9A33D; }
+.site-header .site-nav a{ display:inline-block; min-height:44px; line-height:44px; color:#FFFFFF; text-decoration:none; border-bottom:2px solid transparent; transition:color .15s,border-color .15s; }
+.site-header .site-nav a:hover{ color:#FFFFFF; border-bottom-color:#F2B632; }
+.site-header a:focus-visible{ outline:2px solid #F2B632; outline-offset:2px; }
 @media (min-width:720px){ .site-header{ padding:12px 48px; } }
 
 /* v3.0: series-cap folded INTO the sticky topbar (was a second, separate dark band
@@ -226,11 +227,12 @@ html{scroll-padding-top:96px}
 .bseal{ position:absolute; top:12px; right:14px; display:flex; align-items:stretch; gap:6px; text-decoration:none; z-index:5; }
 .bseal .bmark{ display:block; width:26px; height:26px; border-radius:5px; animation:bglow 3s ease-out 1; }
 .bseal .btext{ display:flex; flex-direction:column; justify-content:space-between; height:26px; }
-.bseal .btext span{ font-family:Georgia,"Times New Roman",serif; font-size:10.5px; line-height:1.15; color:#e8d9ae; text-decoration:underline; text-underline-offset:2px; text-decoration-thickness:1px; text-decoration-color:rgba(201,163,61,.8); }
-.bseal:hover .btext span{ color:#C9A33D; }
-.bseal .btip{ position:absolute; top:calc(100% + 7px); right:0; white-space:nowrap; background:#0F172A; border:1px solid rgba(201,163,61,.6); color:#e8d9ae; font-size:10px; font-family:Georgia,serif; padding:4px 9px; border-radius:4px; opacity:0; transform:translateY(-3px); pointer-events:none; transition:opacity .18s ease, transform .18s ease; }
+.bseal .btext span{ font-family:'Archivo','Helvetica Neue',Arial,sans-serif; font-weight:700; font-size:10.5px; line-height:1.15; letter-spacing:.06em; text-transform:uppercase; color:#FFFFFF; text-decoration:none; }
+.bseal:hover .btext span{ color:#F2B632; }
+.bseal:focus-visible{ outline:2px solid #F2B632; outline-offset:3px; }
+.bseal .btip{ position:absolute; top:calc(100% + 7px); right:0; white-space:nowrap; background:#111111; border:1px solid rgba(242,182,50,.7); color:#FFFFFF; font-size:10px; font-family:'Archivo','Helvetica Neue',Arial,sans-serif; padding:4px 9px; border-radius:4px; opacity:0; transform:translateY(-3px); pointer-events:none; transition:opacity .18s ease, transform .18s ease; }
 .bseal:hover .btip, .bseal:focus .btip{ opacity:1; transform:translateY(0); }
-@keyframes bglow{ 0%{box-shadow:0 0 0 0 rgba(201,163,61,0);} 22%{box-shadow:0 0 10px 2px rgba(201,163,61,.75);} 55%{box-shadow:0 0 7px 1px rgba(201,163,61,.35);} 100%{box-shadow:0 0 0 0 rgba(201,163,61,0);} }
+@keyframes bglow{ 0%{box-shadow:0 0 0 0 rgba(242,182,50,0);} 22%{box-shadow:0 0 10px 2px rgba(242,182,50,.8);} 55%{box-shadow:0 0 7px 1px rgba(242,182,50,.4);} 100%{box-shadow:0 0 0 0 rgba(242,182,50,0);} }
 @media (prefers-reduced-motion:reduce){ .bseal .bmark{ animation:none; } }
 
 .site-coverband__body{ padding:32px 24px 40px; max-width:var(--col-w); margin:0 auto; }
@@ -328,7 +330,7 @@ html{scroll-padding-top:96px}
 </nav>
 </div>
 <div class="site-coverband bseal-host">
-  <a class="bseal" href="part-4.html#provenance" aria-label="Provenance for this piece"><svg class="bmark" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><rect width="100" height="100" rx="18" fill="#0F172A" stroke="#C9A33D" stroke-width="4"/><text x="50" y="72" text-anchor="middle" font-family="Georgia,serif" font-weight="600" font-size="66" fill="#C9A33D">B</text></svg><span class="btext"><span>Bursera</span><span>Provenance</span></span><span class="btip">Provenance for this piece</span></a>
+  <a class="bseal" href="part-4.html#provenance" aria-label="Provenance for this piece"><svg class="bmark" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true"><rect width="100" height="100" rx="10" fill="#F2B632"/><path fill="#111111" d="M23.5 79V21H58.9Q63.4 21 67.1 22.8Q70.7 24.5 72.8 27.8Q75 31 75 35.3Q75 39.1 73.7 41.8Q72.4 44.5 70.2 46.2Q68.1 47.8 65.4 48.7V49Q68.5 49.7 71 51.4Q73.6 53.2 75 56.1Q76.5 59.1 76.5 63.3Q76.5 68.3 74.1 71.8Q71.8 75.3 67.9 77.1Q64 79 59.2 79ZM38.6 67.3H55.1Q57.8 67.3 59.4 65.7Q61.1 64.1 61.1 60.8Q61.1 59.1 60.3 57.7Q59.6 56.3 58.2 55.5Q56.8 54.8 54.8 54.8H38.6ZM38.6 44H53.7Q55.6 44 56.9 43.3Q58.2 42.5 58.9 41.2Q59.6 39.8 59.6 38Q59.6 35.3 58 33.7Q56.4 32.2 54 32.2H38.6Z"/></svg><span class="btext"><span>Bursera</span><span>Provenance</span></span><span class="btip">Provenance for this piece</span></a>
   <img class="site-coverband__img site-coverband__img--p1" src="ai-history-bloomberg-header.jpg" width="1376" height="768" alt="Predictive, Generative, Agentic &mdash; a word-cloud cover over a blue and violet particle field.">
   <div class="site-coverband__body">
     <div class="site-coverband__partnum">Part 1 of 4</div>
